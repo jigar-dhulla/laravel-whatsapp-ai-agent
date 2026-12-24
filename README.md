@@ -65,6 +65,8 @@ php artisan queue:work                                     # run agents and send
 
 Now send a message from one of the chats you configured. Your agent will reply.
 
+Running this in production? See the [deployment guide](docs/deployment.md) for Supervisor and systemd examples.
+
 > Stuck? Run `php artisan wa:status` to check that wacli is authenticated and connected, and to see how your agents are configured.
 
 ## Configuration
